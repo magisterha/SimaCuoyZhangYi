@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Análisis de Sima Cuo y Zhang Yi</title>
+    
+    <style type="text/css">
+        /* --- Tailwind CSS Pre-compilado (Preflight & Utilitarios Usados) --- */
+        *,::before,::after{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::before,::after{--tw-content:''}html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif,"Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol","Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,samp,pre{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-size:100%;font-weight:inherit;line-height:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,[type='button'],[type='reset'],[type='submit']{-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type='search']{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dl,dd,h1,h2,h3,h4,h5,h6,hr,figure,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}ol,ul,menu{list-style:none;margin:0;padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}button, [role="button"]{cursor:pointer}:disabled{cursor:default}img,svg,video,canvas,audio,iframe,embed,object{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]{display:none}
+        .mb-4{margin-bottom:1rem}.mb-6{margin-bottom:1.5rem}.mb-10{margin-bottom:2.5rem}.mt-1{margin-top:0.25rem}.mt-2{margin-top:0.5rem}.mt-4{margin-top:1rem}.mt-6{margin-top:1.5rem}.my-6{margin-top:1.5rem;margin-bottom:1.5rem}
+        .block{display:block}.h-screen{height:100vh}.w-80{width:20rem}
+        .overflow-y-auto{overflow-y:auto}.rounded-lg{border-radius:0.5rem}.rounded-md{border-radius:0.375rem}
+        .border-b-2{border-bottom-width:2px}.border-stone-300{--tw-border-opacity:1;border-color:rgb(214 211 209 / var(--tw-border-opacity))}
+        .bg-stone-100{--tw-bg-opacity:1;background-color:rgb(245 245 244 / var(--tw-bg-opacity))}
+        .bg-stone-200{--tw-bg-opacity:1;background-color:rgb(231 229 228 / var(--tw-bg-opacity))}
+        .bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity))}
+        .p-1{padding:0.25rem}.p-2{padding:0.5rem}.p-3{padding:0.75rem}.p-4{padding:1rem}.p-6{padding:1.5rem}.p-8{padding:2rem}.pb-5{padding-bottom:1.25rem}
+        .text-center{text-align:center}.text-justify{text-align:justify}
+        .text-2xl{font-size:1.5rem;line-height:2rem}.text-5xl{font-size:3rem;line-height:1}
+        .text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}
+        .font-bold{font-weight:700}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.leading-relaxed{line-height:1.625}.tracking-wider{letter-spacing:0.05em}
+        .text-gray-500{--tw-text-opacity:1;color:rgb(107 114 128 / var(--tw-text-opacity))}
+        .text-gray-600{--tw-text-opacity:1;color:rgb(75 85 99 / var(--tw-text-opacity))}
+        .text-gray-700{--tw-text-opacity:1;color:rgb(55 65 81 / var(--tw-text-opacity))}
+        .text-gray-800{--tw-text-opacity:1;color:rgb(31 41 55 / var(--tw-text-opacity))}
+        .shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}
+        .shadow-xl{--tw-shadow:0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}
+        .transition{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter;-webkit-backdrop-filter:backdrop-filter;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}
+        .space-y-3>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}
+        .space-y-4>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}
+        @media (min-width:1024px){.lg\:p-12{padding:3rem}}
+
+        /* --- Estilos Personalizados --- */
+        body{background-color:#f3f0e9;font-family:'Helvetica Neue',Arial,sans-serif;color:#4a4a4a}
+        /* Cambiado para usar fuentes chinas estándar (Songti/Serif) */
+        .textum-classicum{font-family: "Noto Serif SC", "Source Han Serif SC", "Songti SC", serif; font-size: 1.3rem; line-height: 2.2rem;}
+        .verbum{cursor:pointer;transition:background-color .2s ease-in-out, box-shadow .2s ease-in-out; border-radius: 0.25rem; padding: 0 0.1rem;}
+        .verbum:hover{background-color:#ede6d6}
+        .activus{background-color:#cbbca7!important;font-weight:700}
+        
+        /* --- ESTILOS PARA EL SELECTOR DE IDIOMA --- */
+        #language-switcher { display: flex; gap: 0.5rem; border-bottom: 1px solid #e5e7eb; padding-bottom: 1rem; }
+        .lang-btn { flex-grow: 1; padding: 0.5rem; border: 1px solid #d6d3d1; background-color: #f5f5f4; color: #57534e; border-radius: 0.375rem; cursor: pointer; font-weight: 600; transition: background-color 0.2s, color 0.2s; font-size: 0.875rem;}
+        .lang-btn:hover { background-color: #e7e5e4; }
+        .lang-btn.active-lang { background-color: #4a4a4a; color: #ffffff; border-color: #4a4a4a; }
+        
+        /* --- LAYOUT RESPONSIVO (Móvil Primero) --- */
+        .main-layout { padding: 1rem; padding-bottom: calc(45vh + 2rem); }
+        #marginalia-sinistra { position: fixed; bottom: 0; left: 0; right: 0; width: 100%; height: 45vh; z-index: 50; border-top: 2px solid #d6d3d1; box-shadow: 0 -4px 10px rgba(0,0,0,0.1); transform: translateY(0); transition: transform 0.3s ease-in-out; }
+        
+        /* --- LAYOUT PARA ORDENADOR --- */
+        @media (min-width: 1024px) {
+            .main-layout {
+                display: grid;
+                grid-template-columns: 2fr 1fr;
+                gap: 2rem;
+                padding: 2rem;
+            }
+            #marginalia-sinistra {
+                position: sticky;
+                top: 2rem;
+                bottom: auto;
+                left: auto;
+                right: auto;
+                height: calc(100vh - 4rem);
+                width: auto;
+                border-top: none;
+                box-shadow: var(--tw-shadow-xl);
+            }
+        }
+    </style>
+</head>
+<body class="bg-stone-100">
+
+    <div class="main-layout">
+        <main>
+            <header class="text-center mb-10 border-b-2 border-stone-300 pb-5">
+                <h1 id="main-title" class="text-5xl textum-classicum text-gray-800"></h1>
+                <h2 id="subtitle" class="text-2xl text-gray-600 mt-2"></h2>
+            </header>
+            
+            <div id="paragrafus-contentus" class="textum-classicum leading-relaxed text-justify bg-white p-8 lg:p-12 rounded-lg shadow-lg"></div>
+            
+            <footer class="text-center mt-6 text-sm text-gray-500">
+                <p id="footer-text"><i>Haz clic en una palabra para ver su análisis y la traducción de la frase.</i></p>
+            </footer>
+        </main>
+
+        <aside id="marginalia-sinistra" class="bg-white p-6 rounded-t-lg lg:rounded-lg overflow-y-auto">
+            <div id="language-switcher" class="mb-4">
+                <button data-lang="en" class="lang-btn">English</button>
+                <button data-lang="es" class="lang-btn active-lang">Español</button>
+                <button data-lang="zh" class="lang-btn">中文 (繁體)</button>
+            </div>
+            <div id="marginalia-contentus"></div>
+        </aside>
+    </div>
+
+    <script>
+    document.addEventListener('DOMContentLoaded', () => {
+
+        const titulus_originalis = "司馬錯與張儀爭論於秦惠王前"; // Título del capítulo
+        const titulus_translationes = {
+            en: "Sima Cuo and Zhang Yi Debate Before King Hui of Qin (Zhan Guo Ce)",
+            es: "Sima Cuo y Zhang Yi Debaten Ante el Rey Hui de Qin (Zhan Guo Ce)",
+            zh: "司馬錯與張儀爭論於秦惠王前 (戰國策)"
+        };
+
+        const paragrafus = {
+            id: 1,
+            orationes: []
+        };
+        
+        const mainTitle = document.getElementById('main-title');
+        const paragrafusContentus = document.getElementById('paragrafus-contentus');
+        const marginaliaContentus = document.getElementById('marginalia-contentus');
+        const languageSwitcher = document.getElementById('language-switcher');
+        const subtitle = document.getElementById('subtitle');
+        const footerText = document.getElementById('footer-text');
+
+        let idiomaActivo = 'es';
+        let activumVerbum = null;
+        let activaOratio = null;
+
+        const langConfig = {
+            en: { analysisTitle: 'Syntactic Analysis', translationTitle: 'Sentence Translation & Analysis', selectWordText: 'Select a word to see its analysis.', meaningLabel: 'Meaning', footerTextContent: '<i>Click a word to see its analysis and the sentence translation.</i>', analysisKey: 'analysis_morphologicus_en', significationKey: 'en', translationKey: 'en' },
+            es: { analysisTitle: 'Análisis Sintáctico', translationTitle: 'Traducción y Análisis de la Frase', selectWordText: 'Seleccione una palabra para ver su análisis.', meaningLabel: 'Significado', footerTextContent: '<i>Haz clic en una palabra para ver su análisis y la traducción de la frase.</i>', analysisKey: 'analysis_morphologicus', significationKey: 'es', translationKey: 'es' },
+            zh: { analysisTitle: '語法分析', translationTitle: '句子翻譯與分析', selectWordText: '請選取一個單字以查看其分析。', meaningLabel: '意義', footerTextContent: '<i>點擊一個單字以查看其分析及句子翻譯。</i>', analysisKey: 'analysis_morphologicus_zh', significationKey: 'zh', translationKey: 'zh' }
+        };
+
+        function initialRender() {
+            mainTitle.textContent = titulus_originalis;
+            idiomaActivo = document.querySelector('.lang-btn.active-lang').dataset.lang || 'es';
+            subtitle.textContent = titulus_translationes[idiomaActivo];
+            populateAllData_FULL();
+            reddeParagrafum();
+            actualizaMarginalia();
+        }
+
+        // Adaptación de la función de renderizado para manejar el texto chino correctamente
+        function reddeParagrafum() {
+            let html = '';
+            paragrafus.orationes.forEach(oratio => {
+                let oratioHtml = oratio.textus_originalis;
+                // Escapar caracteres especiales para la regex
+                oratio.verba.forEach(verbum => {
+                    const cleanTerminus = verbum.terminus.replace(/[-\/\\^$*+?.()|[\]{}]/g, '\\$&');
+                    // Usamos una regex para asegurar que no reemplazamos dentro de etiquetas ya creadas
+                    const regex = new RegExp(`(${cleanTerminus})(?![^<]*?>|[^<>]*?<\\/)`, 'g');
+                    oratioHtml = oratioHtml.replace(regex, `<span class="verbum" data-verbum-id="${verbum.id_verbi}" data-oratio-id="${oratio.id_orationis}">$1</span>`);
+                });
+                // Separar en párrafos (aunque aquí lo tratamos como frases continuas)
+                html += oratioHtml + ' ';
+            });
+            paragrafusContentus.innerHTML = `<p>${html}</p>`;
+        }
+        
+        function actualizaMarginalia() {
+            let htmlContentus = '';
+            const config = langConfig[idiomaActivo];
+
+            subtitle.textContent = titulus_translationes[idiomaActivo];
+            footerText.innerHTML = config.footerTextContent;
+
+            htmlContentus += `<section id="analysis-morphologicus-section" class="mb-6"><h3 class="text-xl font-semibold text-gray-800 mb-4">${config.analysisTitle}</h3>`;
+            
+            if (activumVerbum) {
+                const analysisText = activumVerbum[config.analysisKey] || activumVerbum.analysis_morphologicus;
+                const meaningText = activumVerbum.significationes[config.significationKey];
+                
+                htmlContentus += `
+                    <h4 class="text-2xl textum-classicum text-gray-800 mb-4">${activumVerbum.terminus}</h4>
+                    <div class="space-y-4">
+                        <div>
+                            <p class="text-gray-700 mt-1">${analysisText}</p>
+                            <p class="text-gray-700 mt-1"><strong>${config.meaningLabel}:</strong> ${meaningText}</p>
+                        </div>
+                    </div>`;
+            } else {
+                htmlContentus += `<div class="p-4 bg-stone-200 rounded-md text-gray-600"><p>${config.selectWordText}</p></div>`;
+            }
+            htmlContentus += `</section>`;
+
+            if (activaOratio) {
+                const translationText = activaOratio.translationes[config.translationKey];
+                
+                htmlContentus += `
+                    <hr class="border-stone-300 my-6">
+                    <section id="analysis-orationis-section">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-4">${config.translationTitle}</h3>
+                        <div class="space-y-3">
+                            <p class="text-gray-800 textum-classicum bg-stone-200 p-3 rounded-md">${activaOratio.textus_originalis}</p>
+                            <div class="text-gray-700 mt-2">${translationText}</div>
+                        </div>
+                    </section>`;
+            }
+            
+            marginaliaContentus.innerHTML = htmlContentus;
+        }
+
+        paragrafusContentus.addEventListener('click', (e) => {
+            const verbumTarget = e.target.closest('.verbum');
+            if (!verbumTarget) {
+                if (!e.target.closest('#marginalia-sinistra')) {
+                    document.querySelectorAll('.activus').forEach(el => el.classList.remove('activus'));
+                    activumVerbum = null;
+                    activaOratio = null;
+                    actualizaMarginalia();
+                }
+                return;
+            }
+
+            const isAlreadyActive = verbumTarget.classList.contains('activus');
+            document.querySelectorAll('.activus').forEach(el => el.classList.remove('activus'));
+            if (isAlreadyActive) {
+                activumVerbum = null;
+                activaOratio = null;
+                actualizaMarginalia();
+                return;
+            }
+
+            const verbumId = verbumTarget.dataset.verbumId;
+            const oratioId = verbumTarget.dataset.oratioId;
+            activaOratio = paragrafus.orationes.find(o => o.id_orationis === oratioId);
+            if (activaOratio) {
+                activumVerbum = activaOratio.verba.find(v => v.id_verbi === verbumId);
+            }
+            verbumTarget.classList.add('activus');
+            actualizaMarginalia();
+        });
+
+        languageSwitcher.addEventListener('click', (e) => {
+            const targetBtn = e.target.closest('.lang-btn');
+            if (!targetBtn) return;
+            
+            const newLang = targetBtn.dataset.lang;
+            if (newLang === idiomaActivo) return;
+            
+            idiomaActivo = newLang;
+            
+            languageSwitcher.querySelector('.active-lang').classList.remove('active-lang');
+            targetBtn.classList.add('active-lang');
+            
+            actualizaMarginalia();
+        });
+
+        function populateAllData_FULL() {
+            paragrafus.orationes = [
+                {
+                    id_orationis: 'o1',
+                    textus_originalis: "司馬錯與張儀爭論於秦惠王前。",
+                    translationes: {
+                        en: "<strong>Translation:</strong> Sima Cuo and Zhang Yi debated before King Hui of Qin.<br><br><strong>Analysis:</strong> The text begins by establishing the setting and the main characters: Sima Cuo and Zhang Yi, two influential strategists, are presenting opposing viewpoints to their ruler, King Hui of Qin.",
+                        es: "<strong>Traducción:</strong> Sima Cuo y Zhang Yi debatieron ante el Rey Hui de Qin.<br><br><strong>Análisis:</strong> El texto comienza estableciendo el escenario y los personajes principales: Sima Cuo y Zhang Yi, dos influyentes estrategas, presentan puntos de vista opuestos a su gobernante, el Rey Hui de Qin.",
+                        zh: "<strong>翻譯:</strong> 司馬錯和張儀在秦惠王面前爭論。<br><br><strong>分析:</strong> 文本開篇設定了場景和主要人物：司馬錯和張儀這兩位有影響力的戰略家，正在向他們的君主秦惠王呈述對立的觀點。"
+                    },
+                    verba: [
+                        { id_verbi: 'v1_1', terminus: '司馬錯', analysis_morphologicus: 'Nombre Propio, Sujeto', analysis_morphologicus_en: 'Proper Noun, Subject', analysis_morphologicus_zh: '專有名詞，主語', significationes: { es: 'Sima Cuo', en: 'Sima Cuo', zh: '司馬錯' } },
+                        { id_verbi: 'v1_2', terminus: '與', analysis_morphologicus: 'Conjunción', analysis_morphologicus_en: 'Conjunction', analysis_morphologicus_zh: '連詞', significationes: { es: 'y', en: 'and', zh: '和' } },
+                        { id_verbi: 'v1_3', terminus: '張儀', analysis_morphologicus: 'Nombre Propio, Sujeto', analysis_morphologicus_en: 'Proper Noun, Subject', analysis_morphologicus_zh: '專有名詞，主語', significationes: { es: 'Zhang Yi', en: 'Zhang Yi', zh: '張儀' } },
+                        { id_verbi: 'v1_4', terminus: '爭論於', analysis_morphologicus: 'Verbo + Preposición', analysis_morphologicus_en: 'Verb + Preposition', analysis_morphologicus_zh: '動詞 + 介詞', significationes: { es: 'debatieron en/ante', en: 'debated at/before', zh: '在...爭論' } },
+                        { id_verbi: 'v1_5', terminus: '秦惠王前', analysis_morphologicus: 'Frase preposicional (Lugar)', analysis_morphologicus_en: 'Prepositional Phrase (Place)', analysis_morphologicus_zh: '介詞短語 (地點)', significationes: { es: 'ante el Rey Hui de Qin', en: 'before King Hui of Qin', zh: '秦惠王面前' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o2',
+                    textus_originalis: "司馬錯欲伐蜀，張儀曰：「不如伐韓。」",
+                    translationes: {
+                        en: "<strong>Translation:</strong> Sima Cuo wanted to attack Shu, but Zhang Yi said: 'It would be better to attack Han.'<br><br><strong>Analysis:</strong> The core of the conflict is presented. Sima Cuo advocates for a westward expansion by conquering the state of Shu, while Zhang Yi proposes a direct eastward attack on the state of Han, a central plains power.",
+                        es: "<strong>Traducción:</strong> Sima Cuo quería atacar Shu, pero Zhang Yi dijo: 'Sería mejor atacar Han.'<br><br><strong>Análisis:</strong> Se presenta el núcleo del conflicto. Sima Cuo aboga por una expansión hacia el oeste conquistando el estado de Shu, mientras que Zhang Yi propone un ataque directo hacia el este contra el estado de Han, una potencia de las llanuras centrales.",
+                        zh: "<strong>翻譯:</strong> 司馬錯想要討伐蜀國，張儀說：「不如討伐韓國。」<br><br><strong>分析:</strong> 爭論的核心被提出。司馬錯主張向西擴張，征服蜀國；而張儀則建議直接向東攻擊位於中原的強國——韓國。"
+                    },
+                    verba: [
+                        { id_verbi: 'v2_1', terminus: '欲伐蜀', analysis_morphologicus: 'Verbo Auxiliar + Verbo + Objeto', analysis_morphologicus_en: 'Auxiliary Verb + Verb + Object', analysis_morphologicus_zh: '助動詞 + 動詞 + 賓語', significationes: { es: 'deseaba atacar Shu', en: 'wanted to attack Shu', zh: '想要討伐蜀國' } },
+                        { id_verbi: 'v2_2', terminus: '張儀曰', analysis_morphologicus: 'Sujeto + Verbo', analysis_morphologicus_en: 'Subject + Verb', analysis_morphologicus_zh: '主語 + 動詞', significationes: { es: 'Zhang Yi dijo', en: 'Zhang Yi said', zh: '張儀說' } },
+                        { id_verbi: 'v2_3', terminus: '不如伐韓', analysis_morphologicus: 'Comparativo + Verbo + Objeto', analysis_morphologicus_en: 'Comparative + Verb + Object', analysis_morphologicus_zh: '比較結構 + 動詞 + 賓語', significationes: { es: 'es mejor atacar Han', en: 'it is better to attack Han', zh: '不如討伐韓國' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o3',
+                    textus_originalis: "王曰：「請聞其說。」",
+                    translationes: {
+                        en: "<strong>Translation:</strong> The King said: 'Please, let me hear your reasoning.'<br><br><strong>Analysis:</strong> The King acts as a judge, inviting both sides to present their arguments before making a decision. This signals the start of the formal debate.",
+                        es: "<strong>Traducción:</strong> El Rey dijo: 'Por favor, dejadme escuchar vuestro razonamiento.'<br><br><strong>Análisis:</strong> El Rey actúa como juez, invitando a ambas partes a presentar sus argumentos antes de tomar una decisión. Esto marca el inicio del debate formal.",
+                        zh: "<strong>翻譯:</strong> 秦王說：「請讓我聽聽你們的說法。」<br><br><strong>分析:</strong> 秦王扮演了裁決者的角色，邀請雙方陳述論點以便他做出決定。這標誌著正式辯論的開始。"
+                    },
+                    verba: [
+                        { id_verbi: 'v3_1', terminus: '王曰', analysis_morphologicus: 'Sujeto + Verbo', analysis_morphologicus_en: 'Subject + Verb', analysis_morphologicus_zh: '主語 + 動詞', significationes: { es: 'El Rey dijo', en: 'The King said', zh: '王說' } },
+                        { id_verbi: 'v3_2', terminus: '請聞其說', analysis_morphologicus: 'Verbo de cortesía + Verbo + Pronombre + Objeto', analysis_morphologicus_en: 'Polite Verb + Verb + Pronoun + Object', analysis_morphologicus_zh: '敬語動詞 + 動詞 + 代詞 + 賓語', significationes: { es: 'por favor, escucho su razonamiento', en: 'please, I hear your reasoning', zh: '請讓我聽聽你們的說法' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o4',
+                    textus_originalis: "對曰：「親魏善楚，下兵三川，塞轘轅、緱氏之口，當屯留之道，魏絕南陽，楚臨南鄭，秦攻新城、宜陽，以臨二周之郊，誅周主之罪，侵楚、魏之地。",
+                    translationes: {
+                        en: "<strong>Translation:</strong> [Zhang Yi] replied: 'Befriend Wei and be on good terms with Chu, send troops down to Sanchuan, block the passes of Huanyuan and Goushi, and hold the roads of Tunliu. Wei will be cut off from Nanyang, and Chu will be threatened at Nanzheng. Then, Qin can attack Xincheng and Yiyang to menace the outskirts of the two Zhou capitals, punish the crimes of the Zhou ruler, and seize the lands of Chu and Wei.'<br><br><strong>Analysis:</strong> Zhang Yi outlines a complex geopolitical strategy. It involves diplomacy (allying with Wei and Chu) and a multi-pronged military offensive aimed at weakening key rivals and asserting dominance over the heartland, including the politically symbolic Zhou domain.",
+                        es: "<strong>Traducción:</strong> [Zhang Yi] respondió: 'Hagamos amistad con Wei y estemos en buenos términos con Chu, enviemos tropas a Sanchuan, bloqueemos los pasos de Huanyuan y Goushi, y controlemos los caminos de Tunliu. Wei quedará aislado de Nanyang, y Chu será amenazado en Nanzheng. Entonces, Qin podrá atacar Xincheng y Yiyang para amenazar las afueras de las dos capitales Zhou, castigar los crímenes del gobernante Zhou y apoderarse de las tierras de Chu y Wei.'<br><br><strong>Análisis:</strong> Zhang Yi describe una compleja estrategia geopolítica. Implica diplomacia (aliarse con Wei y Chu) y una ofensiva militar en múltiples frentes para debilitar a rivales clave y afirmar el dominio sobre el corazón del territorio, incluido el dominio simbólico de Zhou.",
+                        zh: "<strong>翻譯:</strong> [張儀]回答說：「與魏國親近，與楚國友好，然後出兵攻打三川，堵塞轘轅、緱氏兩個要塞的隘口，占據屯留的道路。這樣，魏國通往南陽的道路就被切斷，楚國的南鄭也面臨威脅，秦國再進攻新城、宜陽，從而逼近東、西兩周的郊外，討伐周天子的罪過，侵占楚、魏兩國的土地。」<br><br><strong>分析:</strong> 張儀概述了一個複雜的地緣政治戰略。這涉及外交（與魏、楚結盟）和多管齊下的軍事進攻，旨在削弱主要對手並確立對中原的統治地位，包括具有政治象徵意義的周王室領地。"
+                    },
+                    verba: [
+                        { id_verbi: 'v4_1', terminus: '對曰', analysis_morphologicus: 'Verbo + Verbo', analysis_morphologicus_en: 'Verb + Verb', analysis_morphologicus_zh: '動詞 + 動詞', significationes: { es: 'respondió diciendo', en: 'replied saying', zh: '回答說' } },
+                        { id_verbi: 'v4_2', terminus: '親魏善楚', analysis_morphologicus: 'Cláusulas paralelas', analysis_morphologicus_en: 'Parallel clauses', analysis_morphologicus_zh: '並列分句', significationes: { es: 'hacerse amigo de Wei, tener buenas relaciones con Chu', en: 'befriend Wei, be on good terms with Chu', zh: '與魏國親近，與楚國友好' } },
+                        { id_verbi: 'v4_3', terminus: '下兵三川', analysis_morphologicus: 'Verbo + Objeto + Lugar', analysis_morphologicus_en: 'Verb + Object + Place', analysis_morphologicus_zh: '動詞 + 賓語 + 地點', significationes: { es: 'enviar tropas a Sanchuan', en: 'send troops to Sanchuan', zh: '出兵攻打三川' } },
+                        { id_verbi: 'v4_4', terminus: '塞轘轅、緱氏之口', analysis_morphologicus: 'Verbo + Objeto', analysis_morphologicus_en: 'Verb + Object', analysis_morphologicus_zh: '動詞 + 賓語', significationes: { es: 'bloquear los pasos de Huanyuan y Goushi', en: 'block the passes of Huanyuan and Goushi', zh: '堵塞轘轅、緱氏的隘口' } },
+                        { id_verbi: 'v4_5', terminus: '誅周主之罪', analysis_morphologicus: 'Verbo + Objeto', analysis_morphologicus_en: 'Verb + Object', analysis_morphologicus_zh: '動詞 + 賓語', significationes: { es: 'castigar los crímenes del gobernante Zhou', en: 'punish the crimes of the Zhou ruler', zh: '討伐周天子的罪過' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o5',
+                    textus_originalis: "周自知不救，九鼎寶器必出。",
+                    translationes: {
+                        en: "<strong>Translation:</strong> The Zhou court, knowing it cannot be saved, will surely hand over the Nine Tripods and other treasures.<br><br><strong>Analysis:</strong> The ultimate prize of Zhang Yi's strategy is the Nine Tripods, the ultimate symbol of legitimate rule over 'all under Heaven'. By capturing them, Qin would gain immense prestige and a powerful claim to the Mandate of Heaven.",
+                        es: "<strong>Traducción:</strong> La corte de Zhou, sabiendo que no puede ser salvada, seguramente entregará los Nueve Trípodes y otros tesoros.<br><br><strong>Análisis:</strong> El premio final de la estrategia de Zhang Yi son los Nueve Trípodes, el máximo símbolo del gobierno legítimo sobre 'todo bajo el Cielo'. Al capturarlos, Qin obtendría un inmenso prestigio y una poderosa reclamación del Mandato del Cielo.",
+                        zh: "<strong>翻譯:</strong> 周天子自知無法得救，必定會交出九鼎等寶器。<br><br><strong>分析:</strong> 張儀策略的終極目標是九鼎，這是統治天下合法性的最高象徵。奪取九鼎，秦國將獲得巨大的聲望和繼承天命的有力證明。"
+                    },
+                    verba: [
+                        { id_verbi: 'v5_1', terminus: '周自知不救', analysis_morphologicus: 'Sujeto + Adverbio + Verbo + Predicado', analysis_morphologicus_en: 'Subject + Adverb + Verb + Predicate', analysis_morphologicus_zh: '主語 + 副詞 + 動詞 + 謂語', significationes: { es: 'Zhou sabe que no puede ser salvado', en: 'Zhou knows itself it cannot be saved', zh: '周自知無法得救' } },
+                        { id_verbi: 'v5_2', terminus: '九鼎寶器必出', analysis_morphologicus: 'Sujeto + Adverbio + Verbo', analysis_morphologicus_en: 'Subject + Adverb + Verb', analysis_morphologicus_zh: '主語 + 副詞 + 動詞', significationes: { es: 'los Nueve Trípodes y tesoros seguramente saldrán', en: 'the Nine Tripods and treasures will surely come out', zh: '九鼎寶器必定會交出' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o6',
+                    textus_originalis: "據九鼎，案圖籍，挾天子以令天下，天下莫敢不聽，此王業也。",
+                    translationes: {
+                        en: "<strong>Translation:</strong> Possessing the Nine Tripods, controlling the maps and records, and holding the Son of Heaven to command the world—no one under Heaven would dare to disobey. This is the enterprise of a true king.<br><br><strong>Analysis:</strong> Zhang Yi concludes his argument by summarizing the path to ultimate power: controlling the symbols of legitimacy (tripods), the administrative tools (maps and records), and the ultimate political puppet (the Zhou king). This, he argues, is the true definition of establishing a royal dynasty ('王業').",
+                        es: "<strong>Traducción:</strong> Poseer los Nueve Trípodes, controlar los mapas y registros, y tener al Hijo del Cielo para comandar el mundo: nadie bajo el Cielo se atrevería a desobedecer. Esta es la empresa de un verdadero rey.<br><br><strong>Análisis:</strong> Zhang Yi concluye su argumento resumiendo el camino hacia el poder supremo: controlar los símbolos de legitimidad (trípodes), las herramientas administrativas (mapas y registros) y el títere político definitivo (el rey de Zhou). Esto, argumenta, es la verdadera definición de establecer una dinastía real ('王業').",
+                        zh: "<strong>翻譯:</strong> 占有九鼎，掌握國家圖冊戶籍，挾持天子來號令天下，天下沒有誰敢不聽從。這才是真正的王業啊。<br><br><strong>分析:</strong> 張儀總結了他的論點，闡述了通往最高權力的道路：控制合法性的象徵（九鼎）、行政管理的工具（圖籍），以及最終的政治傀儡（周天子）。他認為，這才是建立王朝霸業（「王業」）的真正定義。"
+                    },
+                    verba: [
+                        { id_verbi: 'v6_1', terminus: '據九鼎', analysis_morphologicus: 'Verbo + Objeto', analysis_morphologicus_en: 'Verb + Object', analysis_morphologicus_zh: '動賓結構', significationes: { es: 'poseer los Nueve Trípodes', en: 'possess the Nine Tripods', zh: '占有九鼎' } },
+                        { id_verbi: 'v6_2', terminus: '案圖籍', analysis_morphologicus: 'Verbo + Objeto', analysis_morphologicus_en: 'Verb + Object', analysis_morphologicus_zh: '動賓結構', significationes: { es: 'controlar los mapas y registros', en: 'control the maps and records', zh: '掌握圖冊戶籍' } },
+                        { id_verbi: 'v6_3', terminus: '挾天子以令天下', analysis_morphologicus: 'Cláusula de propósito', analysis_morphologicus_en: 'Purpose Clause', analysis_morphologicus_zh: '目的分句', significationes: { es: 'sostener al emperador para ordenar el mundo', en: 'hold the emperor to command the world', zh: '挾持天子來號令天下' } },
+                        { id_verbi: 'v6_4', terminus: '天下莫敢不聽', analysis_morphologicus: 'Cláusula de resultado (Doble negación)', analysis_morphologicus_en: 'Result Clause (Double Negative)', analysis_morphologicus_zh: '結果分句 (雙重否定)', significationes: { es: 'el mundo, nadie se atreve a no escuchar (todos escuchan)', en: 'the world, no one dares not to listen (all listen)', zh: '天下沒有誰敢不聽從' } },
+                        { id_verbi: 'v6_5', terminus: '此王業也', analysis_morphologicus: 'Cláusula de juicio', analysis_morphologicus_en: 'Judgment Clause', analysis_morphologicus_zh: '判斷句', significationes: { es: 'esta es la empresa de un rey', en: 'this is the enterprise of a king', zh: '這是真正的王業' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o7',
+                    textus_originalis: "今夫蜀，西辟之國，而戎狄之長也，弊兵勞眾不足以成名，得其地不足以為利。",
+                    translationes: {
+                        en: "<strong>Translation:</strong> Now, Shu is a remote country to the west and a leader of the Rong and Di barbarians. To exhaust our troops and tire our people there would not be enough to make a name for ourselves, and to gain its land would not be enough to be profitable.<br><br><strong>Analysis:</strong> Zhang Yi dismisses the invasion of Shu as a low-reward endeavor. He characterizes Shu as a backward, barbarian state. Conquering it, he claims, would be a costly effort ('弊兵勞眾') that would yield neither fame ('名') nor significant material gain ('利').",
+                        es: "<strong>Traducción:</strong> Ahora bien, Shu es un país remoto al oeste y un líder de los bárbaros Rong y Di. Agotar nuestras tropas y cansar a nuestro pueblo allí no sería suficiente para hacernos un nombre, y ganar su tierra no sería suficiente para ser rentable.<br><br><strong>Análisis:</strong> Zhang Yi descarta la invasión de Shu como una empresa de baja recompensa. Caracteriza a Shu como un estado atrasado y bárbaro. Conquistarlo, afirma, sería un esfuerzo costoso ('弊兵勞眾') que no reportaría ni fama ('名') ni una ganancia material significativa ('利').",
+                        zh: "<strong>翻譯:</strong> 現在那蜀國，是西部偏遠的國家，是戎狄部族的首領，我們就算耗盡兵力、勞累民眾去攻打它，也不足以成就威名；得到它的土地，也不足以算作重大利益。<br><br><strong>分析:</strong> 張儀將入侵蜀國視為一項低回報的事業而不予考慮。他將蜀國描述為一個落後的蠻夷之邦。他聲稱，征服它將是一項代價高昂的努力（「弊兵勞眾」），既不能帶來名望（「名」），也無法帶來顯著的物質利益（「利」）。"
+                    },
+                    verba: [
+                        { id_verbi: 'v7_1', terminus: '今夫蜀', analysis_morphologicus: 'Partícula + Sujeto', analysis_morphologicus_en: 'Particle + Subject', analysis_morphologicus_zh: '發語詞 + 主語', significationes: { es: 'ahora, Shu', en: 'now, Shu', zh: '現在那蜀國' } },
+                        { id_verbi: 'v7_2', terminus: '西辟之國', analysis_morphologicus: 'Frase nominal, Predicado', analysis_morphologicus_en: 'Noun Phrase, Predicate', analysis_morphologicus_zh: '名詞短語，謂語', significationes: { es: 'un país remoto del oeste', en: 'a remote country of the west', zh: '西部偏遠的國家' } },
+                        { id_verbi: 'v7_3', terminus: '而戎狄之長也', analysis_morphologicus: 'Frase nominal, Predicado', analysis_morphologicus_en: 'Noun Phrase, Predicate', analysis_morphologicus_zh: '名詞短語，謂語', significationes: { es: 'y el líder de los Rong y Di', en: 'and the leader of the Rong and Di', zh: '是戎狄部族的首領' } },
+                        { id_verbi: 'v7_4', terminus: '不足以成名', analysis_morphologicus: 'Frase verbal', analysis_morphologicus_en: 'Verb Phrase', analysis_morphologicus_zh: '動詞短語', significationes: { es: 'no es suficiente para alcanzar la fama', en: 'is not enough to achieve fame', zh: '不足以成就威名' } },
+                        { id_verbi: 'v7_5', terminus: '不足以為利', analysis_morphologicus: 'Frase verbal', analysis_morphologicus_en: 'Verb Phrase', analysis_morphologicus_zh: '動詞短語', significationes: { es: 'no es suficiente para ser un beneficio', en: 'is not enough to be a benefit', zh: '不足以算作利益' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o8',
+                    textus_originalis: "臣聞：『爭名者於朝，爭利者於市。』今三川、周室，天下之市朝也。而翁不爭焉，顧爭於戎狄，去王業遠矣。",
+                    translationes: {
+                        en: "<strong>Translation:</strong> I have heard: 'Those who contend for fame do so at court; those who contend for profit do so at the market.' Now, Sanchuan and the house of Zhou are the market and court of the world. Yet you, sir, do not contend for them, but instead contend with the Rong and Di. This is far from the enterprise of a true king.<br><br><strong>Analysis:</strong> Zhang Yi uses an aphorism to strengthen his point. He equates the central plains (Sanchuan and Zhou) with the 'court' (fame) and 'market' (profit) of the world. He criticizes Sima Cuo's plan as a distraction, arguing that focusing on the 'barbarians' instead of the true center of power is straying far from the path to kingship.",
+                        es: "<strong>Traducción:</strong> He oído: 'Quienes contienden por la fama lo hacen en la corte; quienes contienden por el beneficio lo hacen en el mercado.' Ahora, Sanchuan and la casa de Zhou son el mercado y la corte del mundo. Y sin embargo, usted, señor, no contiende por ellos, sino que contiende con los Rong y Di. Esto está lejos de la empresa de un verdadero rey.<br><br><strong>Análisis:</strong> Zhang Yi utiliza un aforismo para reforzar su argumento. Equipara las llanuras centrales (Sanchuan y Zhou) con la 'corte' (fama) y el 'mercado' (beneficio) del mundo. Critica el plan de Sima Cuo como una distracción, argumentando que centrarse en los 'bárbaros' en lugar del verdadero centro de poder es alejarse mucho del camino hacia la realeza.",
+                        zh: "<strong>翻譯:</strong> 我聽說：『爭奪名聲的人在朝廷，爭奪利益的人在市場。』如今的三川地區和周王室，就是天下的市場與朝廷。而您不在這裡爭奪，反而去和戎狄爭鬥，這離王業的目標就太遠了。<br><br><strong>分析:</strong> 張儀引用一句格言來加強他的觀點。他將中原（三川和周室）比作天下的「朝廷」（名聲）和「市場」（利益）。他批評司馬錯的計劃是分散注意力，認為專注於「戎狄」而非真正的權力中心，是偏離了成就王業的道路。"
+                    },
+                    verba: [
+                        { id_verbi: 'v8_1', terminus: '臣聞', analysis_morphologicus: 'Sujeto + Verbo', analysis_morphologicus_en: 'Subject + Verb', analysis_morphologicus_zh: '主語 + 動詞', significationes: { es: 'Yo (su sirviente) he oído', en: 'I (your servant) have heard', zh: '我聽說' } },
+                        { id_verbi: 'v8_2', terminus: '爭名者於朝，爭利者於市', analysis_morphologicus: 'Cita (Estructura paralela)', analysis_morphologicus_en: 'Quotation (Parallel structure)', analysis_morphologicus_zh: '引文 (並列結構)', significationes: { es: 'quien busca fama en la corte, quien busca beneficio en el mercado', en: 'he who seeks fame at court, he who seeks profit at the market', zh: '爭名在朝廷，爭利在市場' } },
+                        { id_verbi: 'v8_3', terminus: '天下之市朝也', analysis_morphologicus: 'Frase de juicio', analysis_morphologicus_en: 'Judgment phrase', analysis_morphologicus_zh: '判斷句', significationes: { es: 'son el mercado y la corte del mundo', en: 'are the market and court of the world', zh: '是天下的市場與朝廷' } },
+                        { id_verbi: 'v8_4', terminus: '去王業遠矣', analysis_morphologicus: 'Cláusula de resultado', analysis_morphologicus_en: 'Result clause', analysis_morphologicus_zh: '結果分句', significationes: { es: 'se aleja mucho de la empresa de un rey', en: 'strays far from the enterprise of a king', zh: '離王業的目標太遠了' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o9',
+                    textus_originalis: "司馬錯曰：「不然，臣聞之，欲富國者，務廣其地；欲強兵者，務富其民；欲王者，務博其德。",
+                    translationes: {
+                        en: "<strong>Translation:</strong> Sima Cuo said: 'Not so. I have heard that those who wish to enrich the state must work to expand its territory; those who wish to strengthen the army must work to enrich its people; and those who wish to become a true king must work to broaden their virtue.'<br><br><strong>Analysis:</strong> Sima Cuo begins his rebuttal with a different political philosophy. He presents a three-part maxim linking concrete actions to desired outcomes: land leads to a rich state, a rich populace leads to a strong army, and broad virtue leads to true kingship. This sets up his argument that attacking Shu is the practical first step.",
+                        es: "<strong>Traducción:</strong> Sima Cuo dijo: 'No es así. He oído que quienes desean enriquecer el estado deben trabajar para expandir su territorio; quienes desean fortalecer el ejército deben trabajar para enriquecer a su pueblo; y quienes desean convertirse en un verdadero rey deben trabajar para ampliar su virtud.'<br><br><strong>Análisis:</strong> Sima Cuo comienza su refutación con una filosofía política diferente. Presenta una máxima en tres partes que vincula acciones concretas con resultados deseados: la tierra conduce a un estado rico, un pueblo rico conduce a un ejército fuerte, y una amplia virtud conduce a la verdadera realeza. Esto prepara su argumento de que atacar Shu es el primer paso práctico.",
+                        zh: "<strong>翻譯:</strong> 司馬錯說：「不是這樣。我聽說，想要使國家富裕的，必須致力於擴展它的領土；想要使軍隊強大的，必須致力於讓人民富足；想要稱王天下的，必須致力於廣施他的恩德。」<br><br><strong>分析:</strong> 司馬錯以一種不同的政治哲學開始反駁。他提出了一個三段式的格言，將具體行動與期望結果聯繫起來：土地帶來富裕的國家，富裕的人民帶來強大的軍隊，廣博的德行帶來真正的王權。這為他接下來論證攻打蜀國是務實的第一步奠定了基礎。"
+                    },
+                    verba: [
+                        { id_verbi: 'v9_1', terminus: '不然', analysis_morphologicus: 'Negación', analysis_morphologicus_en: 'Negation', analysis_morphologicus_zh: '否定詞', significationes: { es: 'no es así', en: 'not so', zh: '不是這樣' } },
+                        { id_verbi: 'v9_2', terminus: '欲富國者，務廣其地', analysis_morphologicus: 'Cláusula paralela 1', analysis_morphologicus_en: 'Parallel clause 1', analysis_morphologicus_zh: '並列分句1', significationes: { es: 'quien desea enriquecer el país, debe expandir su tierra', en: 'he who wishes to enrich the country, must expand its land', zh: '想富國的，務必擴展其地' } },
+                        { id_verbi: 'v9_3', terminus: '欲強兵者，務富其民', analysis_morphologicus: 'Cláusula paralela 2', analysis_morphologicus_en: 'Parallel clause 2', analysis_morphologicus_zh: '並列分句2', significationes: { es: 'quien desea un ejército fuerte, debe enriquecer a su pueblo', en: 'he who wishes for a strong army, must enrich his people', zh: '想強兵的，務必富裕其民' } },
+                        { id_verbi: 'v9_4', terminus: '欲王者，務博其德', analysis_morphologicus: 'Cláusula paralela 3', analysis_morphologicus_en: 'Parallel clause 3', analysis_morphologicus_zh: '並列分句3', significationes: { es: 'quien desea ser rey, debe ampliar su virtud', en: 'he who wishes to be king, must broaden his virtue', zh: '想稱王的，務必廣施其德' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o10',
+                    textus_originalis: "三資者備，而王隨之矣。",
+                    translationes: {
+                        en: "<strong>Translation:</strong> When these three resources are prepared, kingship will follow.<br><br><strong>Analysis:</strong> This is the conclusion of his opening maxim. Sima Cuo argues that kingship is not something to be seized symbolically (as Zhang Yi suggests), but rather the natural outcome once the foundational elements (land, wealth, virtue) are in place.",
+                        es: "<strong>Traducción:</strong> Cuando estos tres recursos están preparados, la realeza vendrá por sí sola.<br><br><strong>Análisis:</strong> Esta es la conclusión de su máxima inicial. Sima Cuo argumenta que la realeza no es algo que se deba tomar simbólicamente (como sugiere Zhang Yi), sino el resultado natural una vez que los elementos fundamentales (tierra, riqueza, virtud) están establecidos.",
+                        zh: "<strong>翻譯:</strong> 這三樣資本都具備了，王業就會隨之而來。<br><br><strong>分析:</strong> 這是他開篇格言的結論。司馬錯認為，王權並非像張儀所建議的那樣可以通過象徵性手段奪取，而是在基礎要素（土地、財富、德行）到位後自然而然的結果。"
+                    },
+                    verba: [
+                        { id_verbi: 'v10_1', terminus: '三資者備', analysis_morphologicus: 'Sujeto + Predicado', analysis_morphologicus_en: 'Subject + Predicate', analysis_morphologicus_zh: '主謂結構', significationes: { es: 'estos tres recursos están preparados', en: 'these three resources are prepared', zh: '這三樣資本都具備了' } },
+                        { id_verbi: 'v10_2', terminus: '而王隨之矣', analysis_morphologicus: 'Cláusula de resultado', analysis_morphologicus_en: 'Result Clause', analysis_morphologicus_zh: '結果分句', significationes: { es: 'y la realeza lo seguirá', en: 'and kingship will follow it', zh: '王業就會隨之而來' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o11',
+                    textus_originalis: "今王之地小民貧，故臣願從事於易。",
+                    translationes: {
+                        en: "<strong>Translation:</strong> At present, Your Majesty's territory is small and your people are poor, so I wish to undertake what is easy.<br><br><strong>Analysis:</strong> Sima Cuo presents a pragmatic assessment of Qin's current situation. He argues that Qin is not yet strong enough for a major confrontation in the central plains. Therefore, he advocates for a more practical, achievable goal: '從事於易' (undertake what is easy), which he will define as the conquest of Shu.",
+                        es: "<strong>Traducción:</strong> En la actualidad, el territorio de Su Majestad es pequeño y su pueblo es pobre, por lo que deseo emprender lo que es fácil.<br><br><strong>Análisis:</strong> Sima Cuo presenta una evaluación pragmática de la situación actual de Qin. Sostiene que Qin aún no es lo suficientemente fuerte para una confrontación importante en las llanuras centrales. Por lo tanto, aboga por un objetivo más práctico y alcanzable: '從事於易' (emprender lo que es fácil), que definirá como la conquista de Shu.",
+                        zh: "<strong>翻譯:</strong> 現在大王的土地狹小，人民貧窮，所以我希望能先從容易的事情著手。<br><br><strong>分析:</strong> 司馬錯對秦國的現狀進行了務實的評估。他認為秦國還不夠強大，無法在中原進行大規模的對抗。因此，他主張先實現一個更實際、更容易達成的目標：「從事於易」（做容易的事），他接下來將把這定義為征服蜀國。"
+                    },
+                    verba: [
+                        { id_verbi: 'v11_1', terminus: '今王之地小民貧', analysis_morphologicus: 'Frases paralelas (S-P)', analysis_morphologicus_en: 'Parallel phrases (S-P)', analysis_morphologicus_zh: '並列短語 (主謂)', significationes: { es: 'ahora, la tierra del rey es pequeña, el pueblo es pobre', en: 'now, the king\'s land is small, the people are poor', zh: '現在大王的土地小，人民窮' } },
+                        { id_verbi: 'v11_2', terminus: '故臣願從事於易', analysis_morphologicus: 'Cláusula de conclusión', analysis_morphologicus_en: 'Conclusion clause', analysis_morphologicus_zh: '結論分句', significationes: { es: 'por eso yo deseo emprender lo fácil', en: 'therefore I wish to undertake what is easy', zh: '所以我希望能先從容易的事情著手' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o12',
+                    textus_originalis: "夫蜀，西辟之國也，而戎狄之長，而有桀、紂之亂。",
+                    translationes: {
+                        en: "<strong>Translation:</strong> Shu is a remote country to the west, a leader of the Rong and Di barbarians, and it suffers from the kind of chaos caused by Jie and Zhou.<br><br><strong>Analysis:</strong> Sima Cuo uses Zhang Yi's own description of Shu (remote, barbarian) but adds a critical piece of information: its government is in turmoil, comparable to the tyrannical reigns of Jie and Zhou, the last rulers of the Xia and Shang dynasties. This weakness makes it an easy target.",
+                        es: "<strong>Traducción:</strong> Shu es un país remoto al oeste, un líder de los bárbaros Rong y Di, y sufre el tipo de caos causado por Jie y Zhou.<br><br><strong>Análisis:</strong> Sima Cuo utiliza la propia descripción de Shu de Zhang Yi (remoto, bárbaro) pero añade una información crucial: su gobierno es un caos, comparable a los reinados tiránicos de Jie y Zhou, los últimos gobernantes de las dinastías Xia y Shang. Esta debilidad lo convierte en un objetivo fácil.",
+                        zh: "<strong>翻譯:</strong> 那蜀國是西部偏遠的國家，是戎狄的首領，而且國內有像夏桀、商紂那樣的暴亂。<br><br><strong>分析:</strong> 司馬錯沿用了張儀對蜀國的描述（偏遠、蠻夷），但增加了一個關鍵信息：其政府正處於動盪之中，堪比夏、商兩朝末代暴君桀和紂的統治。這種內部混亂使其成為一個唾手可得的目標。"
+                    },
+                    verba: [
+                        { id_verbi: 'v12_1', terminus: '有桀、紂之亂', analysis_morphologicus: 'Cláusula existencial', analysis_morphologicus_en: 'Existential clause', analysis_morphologicus_zh: '存現句', significationes: { es: 'tiene el desorden de Jie y Zhou', en: 'has the disorder of Jie and Zhou', zh: '有像桀、紂那樣的暴亂' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o13',
+                    textus_originalis: "以秦攻之，譬如使豺狼逐群羊也。",
+                    translationes: {
+                        en: "<strong>Translation:</strong> For Qin to attack it would be like setting a jackal or wolf to chase a flock of sheep.<br><br><strong>Analysis:</strong> A vivid metaphor to emphasize how easy the conquest of Shu would be. Qin's powerful, organized army is compared to a predator, while the chaotic state of Shu is compared to defenseless prey.",
+                        es: "<strong>Traducción:</strong> Que Qin lo ataque sería como soltar un chacal o un lobo para que persiga a un rebaño de ovejas.<br><br><strong>Análisis:</strong> Una vívida metáfora para enfatizar lo fácil que sería la conquista de Shu. El poderoso y organizado ejército de Qin se compara con un depredador, mientras que el caótico estado de Shu se compara con una presa indefensa.",
+                        zh: "<strong>翻譯:</strong> 用秦國的軍力去攻打它，就好比讓豺狼去追趕羊群一樣。<br><br><strong>分析:</strong> 一個生動的比喻，強調征服蜀國將是多麼輕而易舉。秦國強大而有組織的軍隊被比作捕食者，而混亂的蜀國則被比作毫無防備的獵物。"
+                    },
+                    verba: [
+                        { id_verbi: 'v13_1', terminus: '以秦攻之', analysis_morphologicus: 'Cláusula preposicional', analysis_morphologicus_en: 'Prepositional clause', analysis_morphologicus_zh: '介詞分句', significationes: { es: 'con Qin para atacarlo', en: 'with Qin to attack it', zh: '用秦國的軍力去攻打它' } },
+                        { id_verbi: 'v13_2', terminus: '譬如', analysis_morphologicus: 'Adverbio', analysis_morphologicus_en: 'Adverb', analysis_morphologicus_zh: '副詞', significationes: { es: 'por ejemplo, es como', en: 'for example, it is like', zh: '好比' } },
+                        { id_verbi: 'v13_3', terminus: '使豺狼逐群羊也', analysis_morphologicus: 'Cláusula comparativa', analysis_morphologicus_en: 'Comparative clause', analysis_morphologicus_zh: '比較分句', significationes: { es: 'hacer que un chacal/lobo persiga a un rebaño de ovejas', en: 'to make a jackal/wolf chase a flock of sheep', zh: '讓豺狼去追趕羊群' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o14',
+                    textus_originalis: "取其地，足以廣國也；得其財，足以富民；繕兵不傷眾，而彼以服矣。",
+                    translationes: {
+                        en: "<strong>Translation:</strong> Taking its territory is enough to enlarge our state; obtaining its wealth is enough to enrich our people; we can prepare our troops without harming our population, and that state will be subjugated.<br><br><strong>Analysis:</strong> Sima Cuo directly links the conquest of Shu to the first two points of his maxim: expanding territory ('廣國') and enriching the people ('富民'). He adds that this can be achieved at a low cost ('不傷眾'), making it a highly efficient and beneficial campaign.",
+                        es: "<strong>Traducción:</strong> Tomar su territorio es suficiente para ampliar nuestro estado; obtener su riqueza es suficiente para enriquecer a nuestro pueblo; podemos preparar nuestras tropas sin dañar a nuestra población, y ese estado será subyugado.<br><br><strong>Análisis:</strong> Sima Cuo vincula directamente la conquista de Shu con los dos primeros puntos de su máxima: expandir el territorio ('廣國') y enriquecer al pueblo ('富民'). Añade que esto se puede lograr a bajo costo ('不傷眾'), lo que la convierte en una campaña muy eficiente y beneficiosa.",
+                        zh: "<strong>翻譯:</strong> 奪取它的土地，足以擴大我們的國家；得到它的財富，足以使我們的人民富裕；整頓軍隊而不會損傷我們的人力，而他們就因此降服了。<br><br><strong>分析:</strong> 司馬錯將征服蜀國與他格言的前兩點直接聯繫起來：擴大領土（「廣國」）和富裕人民（「富民」）。他補充說，這一切都能以低廉的代價（「不傷眾」）實現，使其成為一場高效且有利可圖的戰役。"
+                    },
+                    verba: [
+                        { id_verbi: 'v14_1', terminus: '取其地，足以廣國也', analysis_morphologicus: 'Cláusula paralela 1', analysis_morphologicus_en: 'Parallel clause 1', analysis_morphologicus_zh: '並列分句1', significationes: { es: 'tomar su tierra es suficiente para expandir el país', en: 'taking its land is enough to expand the country', zh: '奪取其地，足以擴大國家' } },
+                        { id_verbi: 'v14_2', terminus: '得其財，足以富民', analysis_morphologicus: 'Cláusula paralela 2', analysis_morphologicus_en: 'Parallel clause 2', analysis_morphologicus_zh: '並列分句2', significationes: { es: 'obtener su riqueza es suficiente para enriquecer al pueblo', en: 'obtaining its wealth is enough to enrich the people', zh: '得到其財，足以富裕人民' } },
+                        { id_verbi: 'v14_3', terminus: '繕兵不傷眾', analysis_morphologicus: 'Cláusula', analysis_morphologicus_en: 'Clause', analysis_morphologicus_zh: '分句', significationes: { es: 'preparar tropas sin dañar a la gente', en: 'preparing troops without harming the populace', zh: '整頓軍隊而不損傷人力' } },
+                        { id_verbi: 'v14_4', terminus: '而彼以服矣', analysis_morphologicus: 'Cláusula de resultado', analysis_morphologicus_en: 'Result clause', analysis_morphologicus_zh: '結果分句', significationes: { es: 'y ellos así se someten', en: 'and they thereby submit', zh: '而他們就因此降服了' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o15',
+                    textus_originalis: "故拔一國，而天下不以為暴；利盡西海，諸侯不以為貪。是我一舉而名實兩附，而又有禁暴正亂之名。",
+                    translationes: {
+                        en: "<strong>Translation:</strong> Thus, we conquer a state, yet the world will not consider it tyranny; we exhaust the profits of the Western Sea, yet the feudal lords will not consider it greed. By this one move, both reputation and substance will be ours, and we will also gain the name of one who suppresses tyranny and corrects disorder.<br><br><strong>Analysis:</strong> Sima Cuo argues that conquering Shu is a win-win situation. Because Shu is considered a chaotic, barbarian state, conquering it will not damage Qin's reputation ('不以為暴', '不以為貪'). On the contrary, Qin will gain both tangible benefits ('實', substance/profit) and a good reputation ('名', fame) as a righteous power that brings order to the world ('禁暴正亂之名').",
+                        es: "<strong>Traducción:</strong> Así, conquistamos un estado, pero el mundo no lo considerará tiranía; agotamos los beneficios del Mar Occidental, pero los señores feudales no lo considerarán codicia. Con este único movimiento, tanto la reputación como la sustancia serán nuestras, y también ganaremos el nombre de quien suprime la tiranía y corrige el desorden.<br><br><strong>Análisis:</strong> Sima Cuo sostiene que conquistar Shu es una situación en la que todos ganan. Debido a que Shu es considerado un estado caótico y bárbaro, su conquista no dañará la reputación de Qin ('不以為暴', '不以為貪'). Por el contrario, Qin obtendrá tanto beneficios tangibles ('實', sustancia/beneficio) como una buena reputación ('名', fama) como un poder justo que trae orden al mundo ('禁暴正亂之名').",
+                        zh: "<strong>翻譯:</strong> 因此，我們攻滅了一個國家，天下人卻不認為這是暴行；我們盡取西海的利益，諸侯們卻不認為這是貪婪。這樣我們一舉就能名利雙收，而且還有平定暴亂、匡正混亂的好名聲。<br><br><strong>分析:</strong> 司馬錯認為征服蜀國是一個雙贏的局面。因為蜀國被視為一個混亂的蠻夷之邦，征服它不會損害秦國的聲譽（「不以為暴」、「不以為貪」）。相反，秦國將既獲得實際利益（「實」），又贏得作為為世界帶來秩序的正義力量的好名聲（「名」、「禁暴正亂之名」）。"
+                    },
+                    verba: [
+                        { id_verbi: 'v15_1', terminus: '一舉而名實兩附', analysis_morphologicus: 'Frase idiomática', analysis_morphologicus_en: 'Idiomatic phrase', analysis_morphologicus_zh: '成語', significationes: { es: 'con una acción, fama y sustancia se unen', en: 'with one move, fame and substance both attach', zh: '一舉名利雙收' } },
+                        { id_verbi: 'v15_2', terminus: '又有禁暴正亂之名', analysis_morphologicus: 'Cláusula existencial', analysis_morphologicus_en: 'Existential clause', analysis_morphologicus_zh: '存現句', significationes: { es: 'y además tiene la fama de suprimir la tiranía y corregir el desorden', en: 'and also has the fame of suppressing tyranny and correcting disorder', zh: '還有平定暴亂、匡正混亂的好名聲' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o16',
+                    textus_originalis: "今攻韓劫天子，劫天子，惡名也，而未必利也，又有不義之名，而攻天下之所不欲，危！",
+                    translationes: {
+                        en: "<strong>Translation:</strong> Now, to attack Han and coerce the Son of Heaven—coercing the Son of Heaven is an evil reputation, and it may not necessarily be profitable. It also carries the name of injustice, and to attack what the world does not desire is dangerous!<br><br><strong>Analysis:</strong> Sima Cuo directly attacks Zhang Yi's plan. He argues it would be a public relations disaster, earning Qin an 'evil reputation' ('惡名') and the 'name of injustice' ('不義之名'). He points out that the benefits are uncertain ('未必利'), and that acting against the consensus of the other states ('天下之所不欲') is extremely risky ('危').",
+                        es: "<strong>Traducción:</strong> Ahora, atacar a Han y coaccionar al Hijo del Cielo —coaccionar al Hijo del Cielo es una reputación malvada, y puede que no sea necesariamente rentable. También conlleva el nombre de la injusticia, ¡y atacar lo que el mundo no desea es peligroso!<br><br><strong>Análisis:</strong> Sima Cuo ataca directamente el plan de Zhang Yi. Argumenta que sería un desastre de relaciones públicas, lo que le valdría a Qin una 'mala reputación' ('惡名') y el 'nombre de la injusticia' ('不義之名'). Señala que los beneficios son inciertos ('未必利'), y que actuar en contra del consenso de los otros estados ('天下之所不欲') es extremadamente arriesgado ('危').",
+                        zh: "<strong>翻譯:</strong> 現在去攻打韓國、挾持天子，挾持天子會得到壞名聲，而且未必能得到實際利益，還有不義的名聲，並且攻打天下各國都不願看到的事情，這是危險的！<br><br><strong>分析:</strong> 司馬錯直接抨擊張儀的計劃。他認為這將是一場公關災難，會為秦國招來「惡名」和「不義之名」。他指出，這樣做的好處尚不確定（「未必利」），而且違背其他國家的共識（「天下之所不欲」）去行動是極其危險的（「危」）。"
+                    },
+                    verba: [
+                        { id_verbi: 'v16_1', terminus: '今攻韓劫天子', analysis_morphologicus: 'Cláusulas verbales', analysis_morphologicus_en: 'Verb clauses', analysis_morphologicus_zh: '動詞分句', significationes: { es: 'ahora atacar Han y coaccionar al emperador', en: 'now, to attack Han and coerce the emperor', zh: '現在攻打韓國、挾持天子' } },
+                        { id_verbi: 'v16_2', terminus: '惡名也', analysis_morphologicus: 'Frase de juicio', analysis_morphologicus_en: 'Judgment phrase', analysis_morphologicus_zh: '判斷句', significationes: { es: 'es una mala reputación', en: 'is an evil reputation', zh: '是壞名聲' } },
+                        { id_verbi: 'v16_3', terminus: '未必利也', analysis_morphologicus: 'Cláusula (Negación)', analysis_morphologicus_en: 'Clause (Negation)', analysis_morphologicus_zh: '否定分句', significationes: { es: 'no necesariamente es un beneficio', en: 'not necessarily a benefit', zh: '未必能得利' } },
+                        { id_verbi: 'v16_4', terminus: '危', analysis_morphologicus: 'Adjetivo (Predicado)', analysis_morphologicus_en: 'Adjective (Predicate)', analysis_morphologicus_zh: '形容詞 (謂語)', significationes: { es: '¡peligroso!', en: 'dangerous!', zh: '危險' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o17',
+                    textus_originalis: "臣請謁其故：周，天下之宗室也；齊，韓、周之與國也。",
+                    translationes: {
+                        en: "<strong>Translation:</strong> Allow me to explain the reasons: Zhou is the ancestral house of the world; Qi is an ally of both Han and Zhou.<br><br><strong>Analysis:</strong> Sima Cuo begins to detail the specific dangers of Zhang Yi's plan. He points out the existing political alliances: Zhou is universally respected, and attacking its ally Han would also provoke the powerful state of Qi.",
+                        es: "<strong>Traducción:</strong> Permitidme explicar las razones: Zhou es la casa ancestral del mundo; Qi es un aliado tanto de Han como de Zhou.<br><br><strong>Análisis:</strong> Sima Cuo comienza a detallar los peligros específicos del plan de Zhang Yi. Señala las alianzas políticas existentes: Zhou es universalmente respetado, y atacar a su aliado Han también provocaría al poderoso estado de Qi.",
+                        zh: "<strong>翻譯:</strong> 請讓我說明其中的緣故：周王室，是天下共同尊奉的宗主；而齊國，是韓國和周王室的盟國。<br><br><strong>分析:</strong> 司馬錯開始詳細闡述張儀計劃的具體危險。他指出現存的政治聯盟：周王室受到普遍尊重，而攻擊其盟友韓國也將激怒強大的齊國。"
+                    },
+                    verba: [
+                        { id_verbi: 'v17_1', terminus: '臣請謁其故', analysis_morphologicus: 'Sujeto + Verbo de cortesía + Verbo + Objeto', analysis_morphologicus_en: 'Subject + Polite verb + Verb + Object', analysis_morphologicus_zh: '主語 + 敬語動詞 + 動詞 + 賓語', significationes: { es: 'yo pido explicar sus razones', en: 'I ask to explain its reasons', zh: '請讓我說明其中的緣故' } },
+                        { id_verbi: 'v17_2', terminus: '周，天下之宗室也', analysis_morphologicus: 'Sujeto + Frase de juicio', analysis_morphologicus_en: 'Subject + Judgment phrase', analysis_morphologicus_zh: '主語 + 判斷句', significationes: { es: 'Zhou es la casa ancestral del mundo', en: 'Zhou is the ancestral house of the world', zh: '周是天下的宗室' } },
+                        { id_verbi: 'v17_3', terminus: '齊，韓、周之與國也', analysis_morphologicus: 'Sujeto + Frase de juicio', analysis_morphologicus_en: 'Subject + Judgment phrase', analysis_morphologicus_zh: '主語 + 判斷句', significationes: { es: 'Qi es el país aliado de Han y Zhou', en: 'Qi is the allied country of Han and Zhou', zh: '齊是韓、周的盟國' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o18',
+                    textus_originalis: "周自知失九鼎，韓自知亡三川，則必將二所並力合謀，以因於齊、趙，而求解乎楚、魏。",
+                    translationes: {
+                        en: "<strong>Translation:</strong> If Zhou knows it will lose the Nine Tripods and Han knows it will lose Sanchuan, then the two will certainly join forces and conspire together, relying on Qi and Zhao, and seeking aid from Chu and Wei.<br><br><strong>Analysis:</strong> Sima Cuo predicts the diplomatic fallout. An attack on Han would not be an isolated conflict. It would trigger a massive coalition against Qin, as the threatened states (Han and Zhou) would unite and rally support from all other major powers (Qi, Zhao, Chu, Wei).",
+                        es: "<strong>Traducción:</strong> Si Zhou sabe que perderá los Nueve Trípodes y Han sabe que perderá Sanchuan, entonces los dos ciertamente unirán sus fuerzas y conspirarán juntos, confiando en Qi y Zhao, y buscando ayuda de Chu y Wei.<br><br><strong>Análisis:</strong> Sima Cuo predice las consecuencias diplomáticas. Un ataque a Han no sería un conflicto aislado. Desencadenaría una coalición masiva contra Qin, ya que los estados amenazados (Han y Zhou) se unirían y buscarían el apoyo de todas las demás grandes potencias (Qi, Zhao, Chu, Wei).",
+                        zh: "<strong>翻譯:</strong> 周王室自知將失去九鼎，韓國自知將亡掉三川，那麼這兩家必定會聯合起來共同謀劃，去依靠齊國和趙國，並且向楚國和魏國請求解救。<br><br><strong>分析:</strong> 司馬錯預測了外交上的連鎖反應。他指出，對韓國的攻擊不會是一場孤立的衝突，而會引發一場針對秦國的大規模聯盟，因為受到威脅的國家（韓和周）將會聯合起來，並爭取所有其他主要大國（齊、趙、楚、魏）的支持。"
+                    },
+                    verba: [
+                        { id_verbi: 'v18_1', terminus: '必將', analysis_morphologicus: 'Adverbio', analysis_morphologicus_en: 'Adverb', analysis_morphologicus_zh: '副詞', significationes: { es: 'ciertamente', en: 'certainly will', zh: '必定會' } },
+                        { id_verbi: 'v18_2', terminus: '並力合謀', analysis_morphologicus: 'Frases verbales', analysis_morphologicus_en: 'Verb phrases', analysis_morphologicus_zh: '動詞短語', significationes: { es: 'unir fuerzas y conspirar juntos', en: 'join forces and conspire together', zh: '聯合起來共同謀劃' } },
+                        { id_verbi: 'v18_3', terminus: '求解乎楚、魏', analysis_morphologicus: 'Verbo + Preposición + Objeto', analysis_morphologicus_en: 'Verb + Preposition + Object', analysis_morphologicus_zh: '動詞 + 介詞 + 賓語', significationes: { es: 'buscar solución en Chu y Wei', en: 'seek a solution from Chu and Wei', zh: '向楚、魏請求解救' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o19',
+                    textus_originalis: "以鼎與楚，以地與魏，王不能禁。",
+                    translationes: {
+                        en: "<strong>Translation:</strong> They will give the Tripods to Chu and their land to Wei, and Your Majesty will not be able to stop them.<br><br><strong>Analysis:</strong> Sima Cuo highlights the ultimate failure of the plan. To secure aid, Zhou and Han would give away the very prizes Qin seeks (the Tripods and territory) to Qin's rivals, Chu and Wei. Qin would have triggered a massive war and ended up with nothing.",
+                        es: "<strong>Traducción:</strong> Darán los Trípodes a Chu y su tierra a Wei, y Su Majestad no podrá detenerlos.<br><br><strong>Análisis:</strong> Sima Cuo destaca el fracaso final del plan. Para asegurar la ayuda, Zhou y Han regalarían los mismos premios que Qin busca (los Trípodes y el territorio) a los rivales de Qin, Chu y Wei. Qin habría desencadenado una guerra masiva y habría terminado sin nada.",
+                        zh: "<strong>翻譯:</strong> 他們把九鼎送給楚國，把土地送給魏國，大王您是無法禁止的。<br><br><strong>分析:</strong> 司馬錯點出了該計劃的最終失敗之處。為了獲得援助，周和韓會將秦國所追求的獎品（九鼎和土地）送給秦國的對手——楚國和魏國。秦國將引發一場大規模戰爭，最終卻一無所獲。"
+                    },
+                    verba: [
+                        { id_verbi: 'v19_1', terminus: '以鼎與楚', analysis_morphologicus: 'Cláusula preposicional', analysis_morphologicus_en: 'Prepositional clause', analysis_morphologicus_zh: '介詞分句', significationes: { es: 'con los trípodes darlos a Chu', en: 'with the tripods give them to Chu', zh: '把九鼎送給楚國' } },
+                        { id_verbi: 'v19_2', terminus: '以地與魏', analysis_morphologicus: 'Cláusula preposicional', analysis_morphologicus_en: 'Prepositional clause', analysis_morphologicus_zh: '介詞分句', significationes: { es: 'con la tierra darla a Wei', en: 'with the land give it to Wei', zh: '把土地送給魏國' } },
+                        { id_verbi: 'v19_3', terminus: '王不能禁', analysis_morphologicus: 'Sujeto + Verbo modal + Verbo', analysis_morphologicus_en: 'Subject + Modal verb + Verb', analysis_morphologicus_zh: '主語 + 情態動詞 + 動詞', significationes: { es: 'el Rey no puede prohibirlo', en: 'the King cannot forbid it', zh: '大王您是無法禁止的' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o20',
+                    textus_originalis: "此臣所謂危，不如伐蜀之完也。」",
+                    translationes: {
+                        en: "<strong>Translation:</strong> This is what I call dangerous! It is not as sound a plan as attacking Shu.<br><br><strong>Analysis:</strong> Sima Cuo concludes his counter-argument by reiterating that Zhang Yi's plan is 'dangerous' ('危') and contrasts it with his own proposal to attack Shu, which he presents as the 'sound' or 'complete' ('完') and safer option.",
+                        es: "<strong>Traducción:</strong> ¡Esto es lo que yo llamo peligroso! No es un plan tan sólido como atacar Shu.<br><br><strong>Análisis:</strong> Sima Cuo concluye su contraargumento reiterando que el plan de Zhang Yi es 'peligroso' ('危') y lo contrasta con su propia propuesta de atacar Shu, que presenta como la opción 'sólida' o 'completa' ('完') y más segura.",
+                        zh: "<strong>翻譯:</strong> 這就是我所說的危險，遠不如討伐蜀國來得萬全。」<br><br><strong>分析:</strong> 司馬錯總結其反駁論點，重申張儀的計劃是「危險的」（「危」），並將其與自己攻打蜀國的提議進行對比，他將自己的計劃呈現為「萬全的」（「完」）且更安全的選擇。"
+                    },
+                    verba: [
+                        { id_verbi: 'v20_1', terminus: '此臣所謂危', analysis_morphologicus: 'Frase de juicio', analysis_morphologicus_en: 'Judgment phrase', analysis_morphologicus_zh: '判斷句', significationes: { es: 'esto es lo que yo llamo peligroso', en: 'this is what I call dangerous', zh: '這就是我所說的危險' } },
+                        { id_verbi: 'v20_2', terminus: '不如伐蜀之完也', analysis_morphologicus: 'Frase comparativa', analysis_morphologicus_en: 'Comparative phrase', analysis_morphologicus_zh: '比較短語', significationes: { es: 'no es tan completo como atacar Shu', en: 'not as sound/complete as attacking Shu', zh: '不如討伐蜀國來得萬全' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o21',
+                    textus_originalis: "惠王曰：「善！寡人聽子。」",
+                    translationes: {
+                        en: "<strong>Translation:</strong> King Hui said: 'Excellent! I will listen to you.'<br><br><strong>Analysis:</strong> The debate concludes with the King's decision. He is persuaded by Sima Cuo's pragmatic, lower-risk, and high-reward strategy. The use of '寡人' (the lonely one) is a standard humble term for a king to refer to himself. The King's final words signal the official adoption of the plan to conquer Shu.",
+                        es: "<strong>Traducción:</strong> El Rey Hui dijo: '¡Excelente! Te escucharé.'<br><br><strong>Análisis:</strong> El debate concluye con la decisión del Rey. Es persuadido por la estrategia pragmática, de menor riesgo y alta recompensa de Sima Cuo. El uso de '寡人' (el solitario) es un término humilde estándar que un rey usa para referirse a sí mismo. Las palabras finales del Rey señalan la adopción oficial del plan para conquistar Shu.",
+                        zh: "<strong>翻譯:</strong> 惠王說：「好！我聽你的。」<br><br><strong>分析:</strong> 辯論以秦王的決定告終。他被司馬錯務實、低風險、高回報的策略所說服。君王使用「寡人」來自稱是一種標準的謙稱。秦王的最後一句話，標誌著征服蜀國的計劃被正式採納。"
+                    },
+                    verba: [
+                        { id_verbi: 'v21_1', terminus: '善', analysis_morphologicus: 'Adjetivo (Exclamación)', analysis_morphologicus_en: 'Adjective (Exclamation)', analysis_morphologicus_zh: '形容詞 (感嘆)', significationes: { es: '¡bien!, ¡excelente!', en: 'good!, excellent!', zh: '好！' } },
+                        { id_verbi: 'v21_2', terminus: '寡人聽子', analysis_morphologicus: 'Sujeto + Verbo + Objeto', analysis_morphologicus_en: 'Subject + Verb + Object', analysis_morphologicus_zh: '主語 + 動詞 + 賓語', significationes: { es: 'yo (el rey) te escucho', en: 'I (the king) listen to you', zh: '我聽你的' } }
+                    ]
+                }
+            ];
+        }
+
+        // --- INICIALIZACIÓN ---
+        initialRender();
+        
+    });
+    </script>
+</body>
+</html>
